@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Votar + estadísticas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="container">
+    <header><h1>Votar + estadísticas</h1></header>
+    <div class="card">
+      <div class="form-row"><label for="edad">Edad:</label><input id="edad" type="number" min="0" max="120"></div>
+      <div class="form-row"><label for="dep">Departamento:</label>
+        <select id="dep"><option value="">-- Selecciona --</option><option>HUEHUETENANGO</option><option>QUETZALTENANGO</option><option>GUATEMALA</option></select>
+      </div>
+      <div class="menu" style="justify-content:flex-start"><button class="primary" onclick="agregar()">Agregar</button><button onclick="resetear()">Limpiar</button></div>
+      <div style="overflow:auto;margin-top:12px"><table class="table" id="tabla"><thead><tr><th>#</th><th>Departamento</th><th>Edad</th><th>¿Puede votar?</th></tr></thead><tbody></tbody></table></div>
+      <div class="menu" style="justify-content:flex-start;margin-top:14px"><button class="primary" onclick="resumen()">Mostrar resumen</button></div>
+      <div id="out" class="result" style="margin-top:12px">Resumen aquí...</div>
+    </div>
+    <a class="toplink" href="index.html">← Volver al menú</a>
+  </div>
+  <script src="js/votar_form.js"></script>
+</body>
+</html>

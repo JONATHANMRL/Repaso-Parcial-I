@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes y días</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="container">
+    <header><h1>Mes y días</h1></header>
+    <div class="card">
+      <div class="form-row">
+        <label for="mes">Número de mes (1-12):</label>
+        <input id="mes" type="number" min="1" max="12">
+      </div>
+      <div class="form-row">
+        <label for="anio">Año:</label>
+        <input id="anio" type="number">
+      </div>
+      <button class="primary" onclick="calcMes()">Mostrar</button>
+      <div id="out" class="result" style="margin-top:12px">Resultado aquí...</div>
+    </div>
+    <a class="toplink" href="index.html">← Volver al menú</a>
+  </div>
+  <script src="js/mesDias.js"></script>
+</body>
+</html>

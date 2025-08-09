@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gasolina (importe)</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="container">
+    <header><h1>Gasolina (importe)</h1></header>
+    <div class="card">
+      <div class="note">Tabla: A = Magna ($7.00), B = Premium ($7.50), C = Diésel ($5.00)</div>
+      <div class="form-row">
+        <label for="litros">Litros consumidos:</label>
+        <input id="litros" type="number" min="0" step="0.01" placeholder="Ej: 12.5">
+      </div>
+      <div class="form-row">
+        <label for="clave">Clave de gasolina:</label>
+        <select id="clave">
+          <option value="">-- Selecciona --</option>
+          <option value="A">Clave A — Magna</option>
+          <option value="B">Clave B — Premium</option>
+          <option value="C">Clave C — Diésel</option>
+        </select>
+      </div>
+      <button class="primary" onclick="calcGasolina()">Calcular</button>
+      <div id="out" class="result" style="margin-top:12px">Resultado aquí...</div>
+    </div>
+    <a class="toplink" href="index.html">← Volver al menú</a>
+  </div>
+  <script src="js/gasolina.js"></script>
+</body>
+</html>
